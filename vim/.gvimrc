@@ -6,12 +6,19 @@ set lines=35
 
 if has("gui_macvim")
     " MacVim
+    " ----------------------------
 
-    colorscheme macvim
+    "Keep the ditor light even when macOS switches to dark mode.
+    set background=light
+
+    "The macvim scheme can turn text white on beige. Retrobox keeps it dark.
+    colorscheme retrobox
+
     highlight Normal guibg=#EAE3DB
     set guifont=Menlo:h14
 else
     " Gvim
+    " ----------------------------
 
     " Sets the background color
     highlight Normal guibg=#EAE3DB
